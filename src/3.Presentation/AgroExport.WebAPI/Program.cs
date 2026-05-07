@@ -148,9 +148,8 @@ using (var scope = app.Services.CreateScope())
         logger.LogError(ex, "Ocurrió un error al ejecutar el Seeder de datos.");
     }
 }
-// 👆 FIN NUEVO
 
-// 👉 Middleware
+// Middleware
 app.UseMiddleware<ExceptionMiddleware>();
 
 if (app.Environment.IsDevelopment())
